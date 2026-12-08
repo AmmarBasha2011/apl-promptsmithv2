@@ -1,0 +1,20 @@
+{
+  "name": "promptsmithv2",
+  "package": "promptsmithv2",
+  "version": "1.0.0",
+  "title": "مكتبة promptsmithv2 للغة APL",
+  "description": "مكتبة promptsmith للغة APL. كلمات عربية للغة APL تلف حزمة promptsmith.",
+  "entry": "promptsmithv2_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "promptsmithv2"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "promptsmithv2"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-promptsmithv2"
+}
