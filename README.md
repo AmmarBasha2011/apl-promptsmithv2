@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة promptsmithv2 للغة APL
 
 مكتبة promptsmith للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `promptsmith`.
